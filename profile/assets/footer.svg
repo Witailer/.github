@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-label="Witailer · Milano · part of Alkemy+">
+<title>Witailer · Milano · part of Alkemy+</title>
+<style>
+.sans{font-family:'Aeonik','Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+.mono{font-family:'Aeonik Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+
+.ln{stroke-dasharray:100;stroke-dashoffset:100;animation:ln 6s ease-in-out infinite}
+@keyframes ln{0%{stroke-dashoffset:100}40%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+.cur{animation:c 1.1s steps(1) infinite}@keyframes c{50%{opacity:0}}
+</style>
+
+<rect x=".5" y=".5" width="1199" height="139" rx="20" fill="#09090b" stroke="#27272a"/>
+<line x1="48" y1="48" x2="1152" y2="48" stroke="#27272a"/>
+<line x1="48" y1="48" x2="1152" y2="48" stroke="#FF2821" stroke-width="2" pathLength="100" class="ln"/>
+<text x="48" y="98" class="sans" font-size="34" font-weight="800" textLength="186" lengthAdjust="spacingAndGlyphs" fill="#faf9f8">WITAILER</text>
+<rect x="240" y="72" width="8" height="28" fill="#FF2821" class="cur"/>
+<text x="1152" y="92" text-anchor="end" class="mono" font-size="13" letter-spacing="3" fill="#a0a0a6">MILANO · PART OF ALKEMY+ · WITAILER.COM</text>
+
+</svg>
