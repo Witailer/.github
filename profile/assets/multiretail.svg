@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300" role="img" aria-label="Multiretail — Every retail channel in one view">
+<title>Multiretail — Every retail channel in one view</title>
+<style>
+.sans{font-family:'Aeonik','Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+.mono{font-family:'Aeonik Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+
+.pulse{transform-box:fill-box;transform-origin:center;animation:pl 2.4s ease-out infinite}
+@keyframes pl{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.5);opacity:0}}
+</style>
+
+<rect x=".5" y=".5" width="559" height="299" rx="20" fill="#18181b" stroke="#27272a"/>
+<text x="32" y="64" class="sans" font-size="30" font-weight="800" letter-spacing="1" fill="#faf9f8">MULTIRETAIL</text>
+<text x="32" y="92" class="sans" font-size="15" fill="#a0a0a6">Every retail channel in one view</text>
+<g class=""><rect x="428.98" y="28" width="99" height="24" rx="12.0" fill="#18181b" stroke="#9D5FFF" stroke-opacity=".45"/><text x="478" y="44" text-anchor="middle" class="mono" font-size="11" fill="#9D5FFF">OMNICHANNEL</text></g>
+<path id="mr0" d="M74 128 C 240 128, 280 190, 374 190" fill="none" stroke="#3f3f46" stroke-width="2"/><rect x="38" y="116" width="36" height="24" rx="6" fill="#09090b" stroke="#FF78F3" stroke-opacity=".7"/><circle cx="56" cy="128" r="4" fill="#FF78F3"/><circle r="4" fill="#FF78F3"><animateMotion dur="2.6s" begin="-0.0s" repeatCount="indefinite"><mpath href="#mr0"/></animateMotion></circle><path id="mr1" d="M74 160 C 240 160, 280 190, 374 190" fill="none" stroke="#3f3f46" stroke-width="2"/><rect x="38" y="148" width="36" height="24" rx="6" fill="#09090b" stroke="#2e90fa" stroke-opacity=".7"/><circle cx="56" cy="160" r="4" fill="#2e90fa"/><circle r="4" fill="#2e90fa"><animateMotion dur="2.6s" begin="-0.45s" repeatCount="indefinite"><mpath href="#mr1"/></animateMotion></circle><path id="mr2" d="M74 192 C 240 192, 280 190, 374 190" fill="none" stroke="#3f3f46" stroke-width="2"/><rect x="38" y="180" width="36" height="24" rx="6" fill="#09090b" stroke="#9D5FFF" stroke-opacity=".7"/><circle cx="56" cy="192" r="4" fill="#9D5FFF"/><circle r="4" fill="#9D5FFF"><animateMotion dur="2.6s" begin="-0.9s" repeatCount="indefinite"><mpath href="#mr2"/></animateMotion></circle><path id="mr3" d="M74 224 C 240 224, 280 190, 374 190" fill="none" stroke="#3f3f46" stroke-width="2"/><rect x="38" y="212" width="36" height="24" rx="6" fill="#09090b" stroke="#FF2821" stroke-opacity=".7"/><circle cx="56" cy="224" r="4" fill="#FF2821"/><circle r="4" fill="#FF2821"><animateMotion dur="2.6s" begin="-1.35s" repeatCount="indefinite"><mpath href="#mr3"/></animateMotion></circle><path id="mr4" d="M74 256 C 240 256, 280 190, 374 190" fill="none" stroke="#3f3f46" stroke-width="2"/><rect x="38" y="244" width="36" height="24" rx="6" fill="#09090b" stroke="#FF78F3" stroke-opacity=".7"/><circle cx="56" cy="256" r="4" fill="#FF78F3"/><circle r="4" fill="#FF78F3"><animateMotion dur="2.6s" begin="-1.8s" repeatCount="indefinite"><mpath href="#mr4"/></animateMotion></circle>
+<circle cx="430" cy="190" r="56" fill="#09090b" stroke="#FF2821" stroke-width="2"/>
+<circle cx="430" cy="190" r="56" fill="none" stroke="#FF2821" class="pulse"/>
+<text x="430" y="188" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#faf9f8">One view</text>
+<text x="430" y="206" text-anchor="middle" class="mono" font-size="10" letter-spacing="1" fill="#a0a0a6">ALL CHANNELS</text>
+<text x="32" y="286" class="mono" font-size="11" letter-spacing="2" fill="#71717a">EVERY RETAIL CHANNEL · ONE REPORTING LAYER</text>
+
+
+</svg>
